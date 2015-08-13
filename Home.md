@@ -1,0 +1,1 @@
+#install mongodb in linux(ec2)
