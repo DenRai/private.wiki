@@ -6,3 +6,8 @@ name=10gen Repository
 baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64  
 gpgcheck=0  
 enabled=1  
+
+#mongo hadoop connector setup  
+<https://masteringmean.com/lessons/627-Integration-of-MongoDB-and-Hadoop>  
+copy the necessary jar files to under directory  
+$HADOOP_HOME/share/hadoop/common  
